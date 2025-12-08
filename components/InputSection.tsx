@@ -18,7 +18,14 @@ const InputSection: React.FC<InputSectionProps> = ({
   return (
     <section className="min-h-[90vh] flex flex-col items-center justify-center px-6 animate-in fade-in duration-700">
       <div className="max-w-md w-full space-y-12">
-        <div className="text-center space-y-4">
+        <div className="text-center space-y-6">
+          <div className="flex justify-center mb-6">
+            <img
+              src="/logo.png"
+              alt="AuraCraftLab Logo"
+              className="w-32 h-32 md:w-40 md:h-40 object-contain"
+            />
+          </div>
           <h1 className="font-serif text-4xl md:text-5xl text-charcoal tracking-wide">
             AURACRAFTLAB
           </h1>
