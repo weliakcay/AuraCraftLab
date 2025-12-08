@@ -21,13 +21,13 @@ const GridItem: React.FC<GridItemProps> = ({ title, number, label }) => {
       <span className="font-serif text-lg italic text-gold mb-6">
         {label}
       </span>
-      <a 
+      <a
         href={shopUrl}
         target="_blank"
         rel="noopener noreferrer"
         className="font-sans text-[10px] uppercase tracking-widest border-b border-transparent group-hover:border-charcoal transition-all"
       >
-        Shop {number} Energy
+        View Collection
       </a>
     </div>
   );

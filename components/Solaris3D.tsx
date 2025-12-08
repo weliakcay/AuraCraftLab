@@ -486,27 +486,7 @@ const Solaris3D: React.FC = () => {
         border: '1px solid rgba(255, 140, 0, 0.3)',
         position: 'relative'
       }}
-    >
-      <div
-        style={{
-          position: 'absolute',
-          top: '16px',
-          left: '16px',
-          color: 'white',
-          textShadow: '0 2px 8px rgba(0,0,0,0.8)',
-          pointerEvents: 'none',
-          zIndex: 10,
-          fontFamily: 'Inter, sans-serif'
-        }}
-      >
-        <h3 style={{ fontSize: '1.2rem', fontWeight: 500, margin: 0, marginBottom: '4px' }}>
-          Solaris
-        </h3>
-        <p style={{ fontSize: '0.85rem', fontWeight: 300, margin: 0, opacity: 0.9 }}>
-          Drag to orbit. Scroll to zoom.
-        </p>
-      </div>
-    </div>
+    />
   );
 };
 

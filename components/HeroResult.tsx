@@ -33,13 +33,13 @@ const HeroResult: React.FC<HeroResultProps> = ({ number, archetype }) => {
         </div>
 
         <div className="pt-10">
-          <a 
+          <a
             href={shopUrl}
-            target="_blank" 
+            target="_blank"
             rel="noopener noreferrer"
             className="inline-block border border-charcoal/30 px-8 py-3 text-xs font-sans font-medium tracking-[0.2em] uppercase hover:bg-charcoal hover:text-cream hover:border-charcoal transition-all duration-300"
           >
-            Shop Life Path {number} Collection
+            Explore Personalized Collection
           </a>
         </div>
       </div>
