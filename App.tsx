@@ -6,6 +6,7 @@ import InputSection from './components/InputSection';
 import HeroResult from './components/HeroResult';
 import GridResult from './components/GridResult';
 import Footer from './components/Footer';
+import Solaris3D from './components/Solaris3D';
 
 const App: React.FC = () => {
   const [input, setInput] = useState<UserInput>({ fullName: '', birthDate: '' });
@@ -53,12 +54,24 @@ const App: React.FC = () => {
 
       {result && (
         <div ref={resultsRef} className="animate-in fade-in duration-1000 slide-in-from-bottom-10">
-          <HeroResult 
-            number={result.lifePath} 
-            archetype={getArchetype(result.lifePath)} 
+          <HeroResult
+            number={result.lifePath}
+            archetype={getArchetype(result.lifePath)}
           />
-          
-          <GridResult 
+
+          <section className="px-4 py-16 max-w-6xl mx-auto">
+            <div className="text-center mb-8">
+              <h2 className="text-3xl md:text-4xl font-bold text-charcoal mb-3">
+                Your Cosmic Energy
+              </h2>
+              <p className="text-lg text-charcoal/70">
+                Experience the eternal dance of creation
+              </p>
+            </div>
+            <Solaris3D />
+          </section>
+
+          <GridResult
             expression={{ num: result.expression, arch: getArchetype(result.expression) }}
             soulUrge={{ num: result.soulUrge, arch: getArchetype(result.soulUrge) }}
             personality={{ num: result.personality, arch: getArchetype(result.personality) }}
